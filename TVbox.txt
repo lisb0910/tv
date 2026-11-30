@@ -11,12 +11,17 @@ file://Download/4gtv去廣告.json
 file://Download/四季.txt
 
 直播源
+https://raw.githubusercontent.com/lisb0910/tv/main/liveTVList.txt
 https://rb.gy/cbgs6c
 https://is.gd/JRrkfp
-https://raw.githubusercontent.com/lisb0910/tv/main/liveTVList.txt
 https://ha.msbot.dpdns.org/4gtv_api.php
 
 點播源
+非凡影视点播接口地址-主页右上角添加👇：
+https://gh-proxy.org/https://raw.githubusercontent.com/jigedos/1024/master/jsm.json
+无邪多仓
+https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/main/yx.txt
+
 https://qist.wyfc.qzz.io/fty.json
 https://jihulab.com/mengzhu2/ysc/-/raw/main/YSC.json
 https://pastecode.dev/raw/7tvw3n7c/kuzis.json
@@ -24,8 +29,9 @@ https://pastecode.dev/raw/7tvw3n7c/kuzis.json
 
 個人推薦超優綜合主線路:
 http://宝盒接口.top
+http://www.饭太硬.net/tv
 https://www.252035.xyz/z/FongMi.json
-http://a.nxog.top/m/
+http://肥猫.net
 
 https://6800.kstore.vip/fish.json
 https://m.jiabaide.cn
