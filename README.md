@@ -23,31 +23,22 @@ https://is.gd/JRrkfp
 https://raw.githubusercontent.com/lisb0910/tv/main/liveTVList.txt
 
 點播源
-https://github.com/qist/tvbox/blob/7521fe7e1626b8bedf17c6aacb303e882839f029/dianshi.json
-https://jihulab.com/mengzhu2/ysc/-/raw/main/YSC.json
-http://tv.nxog.top/m/
-https://yydsys.top/duo
-http://fty.xxooo.cf/tv
-https://m.jiabaide.cn
-https://毒盒.com/tv/
-http://xhztv.top/4k.json
+非凡影视点播接口地址-主页右上角添加👇：
+https://gh-proxy.org/https://raw.githubusercontent.com/jigedos/1024/master/jsm.json
+无邪多仓
+https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/main/yx.txt
+
 https://qist.wyfc.qzz.io/fty.json
+https://jihulab.com/mengzhu2/ysc/-/raw/main/YSC.json
 https://pastecode.dev/raw/7tvw3n7c/kuzis.json
 裤佬多线
 
 個人推薦超優綜合主線路:
 http://宝盒接口.top
+http://www.饭太硬.net/tv
 https://www.252035.xyz/z/FongMi.json
-http://a.nxog.top/m/
-https://6800.kstore.vip/fish.json
-https://m.jiabaide.cn
-https://毒盒.com/tv/
-http://xhztv.top/4k.json
-https://catbox.n13.club/jk/jsm.json
-http://ok321.top/tv		# OK影视内部接口
-http://ok321.top/ok		# OK影视公开接口
-http://www.饭太硬.cc/tv
-http://肥猫.net/
+http://肥猫.net
+
 
 你懂的
 https://ghfast.top/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/20260103.json
